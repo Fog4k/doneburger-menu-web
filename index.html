@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Done Burger</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="app">
+
+    <!-- HOME -->
+    <div id="home" class="screen active">
+        <h1>DONE BURGER</h1>
+
+        <div class="card" onclick="openScreen('burgers')">BURGERS</div>
+        <div class="card" onclick="openScreen('sandwich')">SANDWICHES</div>
+        <div class="card" onclick="openScreen('snack')">SNACKS</div>
+        <div class="card" onclick="openScreen('sets')">SETS</div>
+        <div class="card" onclick="openScreen('potatoes')">POTATOES</div>
+        <div class="card" onclick="openScreen('salads')">SALADS</div>
+        <div class="card" onclick="openScreen('drinks')">DRINKS</div>
+    </div>
+
+    <!-- BURGERS -->
+    <div id="burgers" class="screen">
+        <button class="back" onclick="goBack()">BACK</button>
+        <h2>BURGERS</h2>
+        <div class="images">
+            <img src="images/1.jpg">
+            <img src="images/2.jpg">
+            <img src="images/3.jpg">
+            <img src="images/4.jpg">
+            <img src="images/5.jpg">
+            <img src="images/6.jpg">
+            <img src="images/7.jpg">
+            <img src="images/8.jpg">
+            <img src="images/9.jpg">
+            <img src="images/10.jpg">
+            <img src="images/11.jpg">
+            <img src="images/12.jpg">
+        </div>
+    </div>
+
+    <!-- SANDWICH -->
+    <div id="sandwich" class="screen">
+        <button class="back" onclick="goBack()">BACK</button>
+        <h2>SANDWICHES</h2>
+        <div class="images">
+            <img src="images/13.jpg">
+            <img src="images/14.jpg">
+        </div>
+    </div>
+
+    <!-- SNACK -->
+    <div id="snack" class="screen">
+        <button class="back" onclick="goBack()">BACK</button>
+        <h2>SNACKS</h2>
+        <div class="images">
+            <img src="images/15.jpg">
+            <img src="images/16.jpg">
+        </div>
+    </div>
+
+    <!-- SETS -->
+    <div id="sets" class="screen">
+        <button class="back" onclick="goBack()">BACK</button>
+        <h2>SETS</h2>
+        <div class="images">
+            <img src="images/17.jpg">
+        </div>
+    </div>
+
+    <!-- POTATOES -->
+    <div id="potatoes" class="screen">
+        <button class="back" onclick="goBack()">BACK</button>
+        <h2>POTATOES</h2>
+        <div class="images">
+            <img src="images/18.jpg">
+        </div>
+    </div>
+
+    <!-- SALADS -->
+    <div id="salads" class="screen">
+        <button class="back" onclick="goBack()">BACK</button>
+        <h2>SALADS</h2>
+        <div class="images">
+            <img src="images/19.jpg">
+        </div>
+    </div>
+
+    <!-- DRINKS -->
+    <div id="drinks" class="screen">
+        <button class="back" onclick="goBack()">BACK</button>
+        <h2>DRINKS</h2>
+        <div class="images">
+            <img src="images/20.jpg">
+        </div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
